@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>IT‑Репетитор — программирование для детей и подростков</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Иконки (можешь заменить на свои) -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
+  <!-- EmailJS -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+
+<body>
+  <header class="header">
+    <div class="container nav">
+      <div class="logo">IT‑Репетитор</div>
+      <nav class="menu" id="menu">
+        <a href="#about">Обо мне</a>
+        <a href="#directions">Направления</a>
+        <a href="#lessons">Как проходят уроки</a>
+        <a href="#why">Почему IT?</a>
+        <a href="#contact" class="btn btn-small">Записаться</a>
+      </nav>
+      <button class="burger" id="burger">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="tag">Для детей и подростков</span>
+        <h1>Откройте мир программирования для вашего ребенка</h1>
+        <p class="hero-sub">
+          Индивидуальные онлайн‑занятия, где мы не просто пишем код, а учимся мыслить логически,
+          создавать собственные игры и сайты.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn">Начать обучение</a>
+          <a href="#directions" class="btn btn-ghost">Узнать больше</a>
+        </div>
+        <div class="hero-badges">
+          <div class="hero-badge">
+            <i class="ri-gamepad-line"></i>
+            <div>
+              <div class="badge-title">Roblox & Scratch</div>
+              <div class="badge-sub">Игровое обучение</div>
+            </div>
+          </div>
+          <div class="hero-badge">
+            <i class="ri-code-box-line"></i>
+            <div>
+              <div class="badge-title">Web‑разработка</div>
+              <div class="badge-sub">HTML, CSS, JS</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-offer">
+          <span>Первый урок со скидкой</span>
+          <span>3+ раза в неделю — специальная цена</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <!-- Иллюстрация: современная градиентная -->
+        <div class="hero-blob"></div>
+        <div class="hero-card">
+          <div class="hero-illus-circle"></div>
+          <div class="hero-illus-child">
+            <div class="hero-illus-head"></div>
+            <div class="hero-illus-body"></div>
+          </div>
+          <div class="hero-illus-laptop"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ОБО МНЕ -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Обо мне и моем подходе</h2>
+        <p>
+          Я помогаю детям не просто изучать программирование, а понимать, как оно работает,
+          и применять знания на практике. Создаем игры, сайты и интерактивные проекты
+          в понятной и комфортной для ребенка форме.
+        </p>
+      </div>
+      <div class="stats">
+        <div class="stat-card">
+          <div class="stat-number">3+ лет</div>
+          <div class="stat-label">успешной практики</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">1500+</div>
+          <div class="stat-label">проведенных занятий</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">100%</div>
+          <div class="stat-label">индивидуальный подход</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- НАПРАВЛЕНИЯ -->
+  <section id="directions" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Направления обучения</h2>
+        <p>
+          Программы адаптируются под возраст и уровень ученика, начиная от визуального кодирования
+          и заканчивая профессиональными языками.
+        </p>
+      </div>
+      <div class="cards-grid">
+        <article class="card">
+          <div class="card-icon"><i class="ri-puzzle-line"></i></div>
+          <h3>Scratch</h3>
+          <div class="card-age">7–10 лет</div>
+          <p>Идеальный старт для самых младших. Изучаем базовые концепции алгоритмов, создавая яркие анимации и 2D‑игры
+            из визуальных блоков.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon"><i class="ri-cube-3-line"></i></div>
+          <h3>Roblox Studio (Lua)</h3>
+          <div class="card-age">10–14 лет</div>
+          <p>Создание полноценных 3D‑миров и игр. Учимся писать настоящий код на языке Lua, проектировать уровни и
+            монетизировать проекты.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon"><i class="ri-window-line"></i></div>
+          <h3>Web‑разработка</h3>
+          <div class="card-age">12+ лет</div>
+          <p>HTML, CSS и JavaScript. Учимся верстать стильные сайты, делать их интерактивными и готовимся к реальным
+            IT‑профессиям.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ЧТО Я ПРЕДЛАГАЮ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Что я предлагаю</h2>
+        <p>Каждое занятие продумано до мелочей для максимальной пользы и интереса.</p>
+      </div>
+      <div class="offer-grid">
+        <div class="offer-card">
+          <i class="ri-game-line"></i>
+          <h3>Игровой формат</h3>
+          <p>Учимся играя, без скучных лекций.</p>
+        </div>
+        <div class="offer-card">
+          <i class="ri-route-line"></i>
+          <h3>Пошаговое объяснение</h3>
+          <p>Сложные темы простым языком.</p>
+        </div>
+        <div class="offer-card">
+          <i class="ri-parent-line"></i>
+          <h3>Связь с родителями</h3>
+          <p>Отчеты о прогрессе и зонах роста.</p>
+        </div>
+        <div class="offer-card">
+          <i class="ri-emotion-laugh-line"></i>
+          <h3>Доверительная атмосфера</h3>
+          <p>Ребенок не боится ошибаться.</p>
+        </div>
+        <div class="offer-card">
+          <i class="ri-focus-2-line"></i>
+          <h3>Осознанное обучение</h3>
+          <p>Понимаем, зачем нужна каждая строчка кода.</p>
+        </div>
+        <div class="offer-card">
+          <i class="ri-folder-user-line"></i>
+          <h3>Собственные проекты</h3>
+          <p>Создаем портфолио с первых уроков.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- КАК ПРОХОДЯТ УРОКИ -->
+  <section id="lessons" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Как проходит идеальное занятие</h2>
+        <p>Структура урока длительностью 50 минут.</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Приветствие и настрой</h3>
+            <span class="timeline-time">3–5 минут</span>
+            <p>Обсуждаем цели и план занятия, создаем позитивный настрой.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Разбор домашнего задания</h3>
+            <span class="timeline-time">5–10 минут</span>
+            <p>Проверяем успехи, отвечаем на возникшие вопросы.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Новая тема и практика</h3>
+            <span class="timeline-time">30–40 минут</span>
+            <p>Пишем код, создаем проекты, применяем теорию в деле.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ПОЧЕМУ IT -->
+  <section id="why" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Почему стоит начать изучать программирование</h2>
+        <p>Это не просто модный навык, а фундаментальная база для развития мозга вашего ребенка.</p>
+      </div>
+      <div class="benefits-grid">
+        <div class="benefit-card">
+          <i class="ri-mind-map"></i>
+          <h3>Логическое мышление</h3>
+          <p>Умение разбивать сложные задачи на простые шаги.</p>
+        </div>
+        <div class="benefit-card">
+          <i class="ri-bug-line"></i>
+          <h3>Решение проблем</h3>
+          <p>Учит анализировать и не бояться ошибок в коде и жизни.</p>
+        </div>
+        <div class="benefit-card">
+          <i class="ri-function-line"></i>
+          <h3>Математика</h3>
+          <p>Заметное улучшение навыков через практическое применение.</p>
+        </div>
+        <div class="benefit-card">
+          <i class="ri-palette-line"></i>
+          <h3>Творчество</h3>
+          <p>Развивает креативность при создании собственных проектов.</p>
+        </div>
+        <div class="benefit-card">
+          <i class="ri-shield-check-line"></i>
+          <h3>Цифровая грамотность</h3>
+          <p>Подготовка ребенка к успешному будущему в IT‑мире.</p>
+        </div>
+        <div class="benefit-card">
+          <i class="ri-star-smile-line"></i>
+          <h3>Уверенность</h3>
+          <p>Повышение самооценки за счет видимых результатов труда.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ФОРМА -->
+  <section id="contact" class="section section-alt">
+    <div class="container contact-grid">
+      <div>
+        <h2>Давайте начнем!</h2>
+        <p class="contact-sub">
+          Заполните форму, и я свяжусь с вами в ближайшее время для обсуждения деталей
+          и назначения пробного урока.
+        </p>
+        <div class="discount-card">
+          <div class="discount-label">Скидка</div>
+          <div class="discount-text">При занятиях 3+ раза в неделю</div>
+        </div>
+      </div>
+      <form id="contactForm" class="form">
+        <label>
+          Ваше имя
+          <input type="text" name="user_name" placeholder="Иван Иванов" required />
+        </label>
+        <label>
+          Email
+          <input type="email" name="user_email" placeholder="email@example.com" required />
+        </label>
+        <label>
+          Телефон (необязательно)
+          <input type="text" name="user_phone" placeholder="+7 (999) 000‑00‑00" />
+        </label>
+        <label>
+          Возраст ребенка и ваши пожелания
+          <textarea name="message" placeholder="Ребенку 10 лет, любит играть в Roblox..." required></textarea>
+        </label>
+        <button type="submit" class="btn btn-full">Отправить заявку</button>
+        <p id="formStatus" class="form-status"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Онлайн‑репетитор по программированию для детей и подростков.</span>
+      <span>© 2026 Все права защищены.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
